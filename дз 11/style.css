@@ -1,0 +1,10 @@
+  .my-box {
+      width: 350px;
+      height: 220px;
+      padding: 15px 10px 20px 10px;
+      margin: 30px;
+      border: 2px dashed red;
+      background-color: green;
+      box-sizing: content-box;
+      color: white;
+    }
